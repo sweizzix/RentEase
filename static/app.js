@@ -117,7 +117,7 @@ function filterBar() {
   const {area = '', max_rent = '', room_type = '', facility = '', available = ''} = filters;
   return `<form class="filter-bar" id="filter-form">
     ${field('Area', 'area', 'search', {placeholder: 'All areas', value: area, list: 'areas'})}
-    <datalist id="areas">${['University Street', 'Al Husn', 'Al Hay Hay Al Sharqi'].map(value => `<option value="${value}"></option>`).join('')}</datalist>
+    <datalist id="areas">${['University Street', 'Al Husn', 'Al Hay Al Sharqi'].map(value => `<option value="${value}"></option>`).join('')}</datalist>
     ${field('Max rent (JOD)', 'max_rent', 'number', {placeholder: 'Any price', min: 0, step: '0.01', value: max_rent})}
     ${select('Room type', 'room_type', [['', 'Any type'], ...optionsFor(roomTypes)], room_type, false)}
     ${field('Facilities', 'facility', 'search', {placeholder: 'e.g. Wi-Fi', value: facility})}
