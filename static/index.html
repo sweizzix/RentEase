@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f5ec">
+  <meta name="description" content="Find student housing, manage your tenancy, and report repairs with RentEase.">
+  <title>RentEase | Student Housing</title>
+  <link rel="stylesheet" href="/style.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <svg class="sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="icon-home" viewBox="0 0 24 24"><path d="m2.5 11 9.5-8 9.5 8M5 9.1V21h14V9.1M9.2 21v-7h5.6v7"/></symbol>
+    <symbol id="icon-location" viewBox="0 0 24 24"><path d="M20 10c0 5.6-8 11-8 11s-8-5.4-8-11a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.6"/></symbol>
+    <symbol id="icon-arrow" viewBox="0 0 24 24"><path d="M4.5 12h14m-6-6 6 6-6 6"/></symbol>
+    <symbol id="icon-diagonal" viewBox="0 0 24 24"><path d="M6 18 18 6M7 6h11v11"/></symbol>
+    <symbol id="icon-search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.3"/><path d="m15.2 15.2 4.8 4.8"/></symbol>
+    <symbol id="icon-grid" viewBox="0 0 24 24"><rect x="4" y="4" width="6" height="6" rx="1"/><rect x="14" y="4" width="6" height="6" rx="1"/><rect x="4" y="14" width="6" height="6" rx="1"/><rect x="14" y="14" width="6" height="6" rx="1"/></symbol>
+    <symbol id="icon-map" viewBox="0 0 24 24"><path d="m3 6 6-2 6 2 6-2v14l-6 2-6-2-6 2V6Zm6-2v14m6-12v14"/></symbol>
+    <symbol id="icon-bed" viewBox="0 0 24 24"><path d="M3 19v-9m18 9v-9M3 15h18M6 11V5h12v6M3 12h18"/></symbol>
+    <symbol id="icon-people" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><path d="M3.5 20v-2a5.5 5.5 0 0 1 11 0v2M16 5a3 3 0 0 1 0 6m1 3a4 4 0 0 1 3.5 4v2"/></symbol>
+    <symbol id="icon-shield" viewBox="0 0 24 24"><path d="m12 3 8 3v5c0 4.8-3.1 8.1-8 10-4.9-1.9-8-5.2-8-10V6l8-3Z"/><path d="m9 12 2 2 4-4"/></symbol>
+    <symbol id="icon-key" viewBox="0 0 24 24"><circle cx="7.5" cy="14.5" r="4.5"/><path d="m10.5 11.5 8-8 2 2-2 2 1.5 1.5-2.5 2.5-1.5-1.5-3.7 3.7"/></symbol>
+    <symbol id="icon-tool" viewBox="0 0 24 24"><path d="M21 6.5 17 10l-3-3 3.5-4A6 6 0 0 0 10 11l-6 6a2.1 2.1 0 0 0 3 3l6-6a6 6 0 0 0 8-7.5Z"/></symbol>
+    <symbol id="icon-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+    <symbol id="icon-calendar" viewBox="0 0 24 24"><rect x="4" y="6" width="16" height="15" rx="2"/><path d="M4 10h16M8 3v5m8-5v5"/></symbol>
+    <symbol id="icon-bell" viewBox="0 0 24 24"><path d="M18 9a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9Zm-8 12h4"/></symbol>
+  </svg>
+  <header class="header">
+    <div class="header-inner wrap">
+      <a class="brand" href="#home" aria-label="RentEase home"><span class="brand-mark"><svg><use href="#icon-home"/></svg></span><span>RentEase<span class="brand-dot">.</span></span></a>
+      <nav class="main-nav" aria-label="Main navigation" id="main-nav"></nav>
+      <div class="account" id="account"></div>
+    </div>
+  </header>
+  <main id="main" tabindex="-1"></main>
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <a class="brand footer-brand" href="#home"><span class="brand-mark"><svg><use href="#icon-home"/></svg></span><span>RentEase<span class="brand-dot">.</span></span></a>
+      <span>Student housing and maintenance · Irbid, Jordan</span>
+      <span>SE440 capstone project</span>
+    </div>
+  </footer>
+  <dialog id="dialog" aria-labelledby="dialog-title"></dialog>
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+</body>
+</html>
